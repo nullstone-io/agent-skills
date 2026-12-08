@@ -1,5 +1,5 @@
 <!-- source: https://docs.nullstone.io/gitops/iac/events.html -->
-<!-- fetched: 2026-04-24 -->
+<!-- fetched: 2026-12-08 -->
 
 # `events` top-level element
 
